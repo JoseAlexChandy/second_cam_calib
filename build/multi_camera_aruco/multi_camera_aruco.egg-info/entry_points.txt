@@ -1,0 +1,3 @@
+[console_scripts]
+multi_camera_aruco_node = multi_camera_aruco.some_node:main
+

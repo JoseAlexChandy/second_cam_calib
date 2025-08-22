@@ -1,0 +1,13 @@
+camera_1:
+  nickname: "alpha"
+  serial_no: "034522061304"
+
+camera_2:
+  nickname: "beta"
+  serial_no: "241222073405"
+  pose: {}  # Add pose parameters if needed
+
+camera_3:
+  nickname: "gamma"
+  serial_no: "105422061428"
+  pose: {}  # Add pose parameters if needed

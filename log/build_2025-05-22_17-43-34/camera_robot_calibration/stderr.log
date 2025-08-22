@@ -1,0 +1,5 @@
+  File "/home/jose/second_cam_calib/install/camera_robot_calibration/lib/python3.10/site-packages/camera_robot_calibration/new_calib.py", line 1198
+    viewer_thread = threading.Thread(target=camera_viewer)
+    ^^^^^^^^^^^^^
+SyntaxError: expected 'except' or 'finally' block
+

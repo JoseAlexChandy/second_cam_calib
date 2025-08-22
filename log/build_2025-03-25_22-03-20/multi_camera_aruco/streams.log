@@ -1,0 +1,17 @@
+[1.156s] Invoking command in '/home/jose/second_cam_calib/build/multi_camera_aruco': PYTHONPATH=/home/jose/second_cam_calib/build/multi_camera_aruco/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/jose/second_cam_calib/install/multi_camera_aruco/lib/python3.10/site-packages: /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py develop --editable --build-directory /home/jose/second_cam_calib/build/multi_camera_aruco/build --no-deps symlink_data
+[1.406s] running develop
+[1.504s] running egg_info
+[1.504s] writing multi_camera_aruco.egg-info/PKG-INFO
+[1.504s] writing dependency_links to multi_camera_aruco.egg-info/dependency_links.txt
+[1.564s] writing entry points to multi_camera_aruco.egg-info/entry_points.txt
+[1.564s] writing requirements to multi_camera_aruco.egg-info/requires.txt
+[1.564s] writing top-level names to multi_camera_aruco.egg-info/top_level.txt
+[1.597s] reading manifest file 'multi_camera_aruco.egg-info/SOURCES.txt'
+[1.663s] writing manifest file 'multi_camera_aruco.egg-info/SOURCES.txt'
+[1.664s] running build_ext
+[1.665s] Creating /home/jose/second_cam_calib/install/multi_camera_aruco/lib/python3.10/site-packages/multi-camera-aruco.egg-link (link to .)
+[1.673s] Installing multi_camera_aruco_node script to /home/jose/second_cam_calib/install/multi_camera_aruco/lib/multi_camera_aruco
+[1.673s] 
+[1.673s] Installed /home/jose/second_cam_calib/build/multi_camera_aruco
+[1.673s] running symlink_data
+[1.844s] Invoked command in '/home/jose/second_cam_calib/build/multi_camera_aruco' returned '0': PYTHONPATH=/home/jose/second_cam_calib/build/multi_camera_aruco/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/jose/second_cam_calib/install/multi_camera_aruco/lib/python3.10/site-packages: /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py develop --editable --build-directory /home/jose/second_cam_calib/build/multi_camera_aruco/build --no-deps symlink_data

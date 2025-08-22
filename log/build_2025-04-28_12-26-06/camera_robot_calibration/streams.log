@@ -1,0 +1,32 @@
+[25.235s] Invoking command in '/home/jose/second_cam_calib/src/camera_robot_calibration': PYTHONPATH=/home/jose/second_cam_calib/build/camera_robot_calibration/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/jose/second_cam_calib/install/camera_robot_calibration/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/camera_robot_calibration build --build-base /home/jose/second_cam_calib/build/camera_robot_calibration/build install --record /home/jose/second_cam_calib/build/camera_robot_calibration/install.log --single-version-externally-managed install_data
+[25.608s] running egg_info
+[25.608s] writing ../../build/camera_robot_calibration/camera_robot_calibration.egg-info/PKG-INFO
+[27.543s] writing dependency_links to ../../build/camera_robot_calibration/camera_robot_calibration.egg-info/dependency_links.txt
+[27.609s] writing entry points to ../../build/camera_robot_calibration/camera_robot_calibration.egg-info/entry_points.txt
+[27.619s] writing requirements to ../../build/camera_robot_calibration/camera_robot_calibration.egg-info/requires.txt
+[27.647s] writing top-level names to ../../build/camera_robot_calibration/camera_robot_calibration.egg-info/top_level.txt
+[27.672s] reading manifest file '../../build/camera_robot_calibration/camera_robot_calibration.egg-info/SOURCES.txt'
+[27.673s] writing manifest file '../../build/camera_robot_calibration/camera_robot_calibration.egg-info/SOURCES.txt'
+[27.686s] running build
+[27.686s] running build_py
+[27.686s] copying camera_robot_calibration/new_calib.py -> /home/jose/second_cam_calib/build/camera_robot_calibration/build/lib/camera_robot_calibration
+[27.687s] running install
+[27.687s] running install_lib
+[27.688s] copying /home/jose/second_cam_calib/build/camera_robot_calibration/build/lib/camera_robot_calibration/new_calib.py -> /home/jose/second_cam_calib/install/camera_robot_calibration/lib/python3.10/site-packages/camera_robot_calibration
+[27.690s] byte-compiling /home/jose/second_cam_calib/install/camera_robot_calibration/lib/python3.10/site-packages/camera_robot_calibration/new_calib.py to new_calib.cpython-310.pyc
+[27.711s] running install_data
+[27.711s] running install_egg_info
+[27.714s] removing '/home/jose/second_cam_calib/install/camera_robot_calibration/lib/python3.10/site-packages/camera_robot_calibration-0.0.1-py3.10.egg-info' (and everything under it)
+[27.714s] Copying ../../build/camera_robot_calibration/camera_robot_calibration.egg-info to /home/jose/second_cam_calib/install/camera_robot_calibration/lib/python3.10/site-packages/camera_robot_calibration-0.0.1-py3.10.egg-info
+[27.715s] running install_scripts
+[27.744s] Installing camera_robot_calibration script to /home/jose/second_cam_calib/install/camera_robot_calibration/lib/camera_robot_calibration
+[27.754s] Installing camera_robot_calibration_tf script to /home/jose/second_cam_calib/install/camera_robot_calibration/lib/camera_robot_calibration
+[27.754s] Installing check_aruco_board_generate script to /home/jose/second_cam_calib/install/camera_robot_calibration/lib/camera_robot_calibration
+[27.755s] Installing checkerboard_aruco_new_camera_robot_calibration script to /home/jose/second_cam_calib/install/camera_robot_calibration/lib/camera_robot_calibration
+[27.755s] Installing franka_robot_control script to /home/jose/second_cam_calib/install/camera_robot_calibration/lib/camera_robot_calibration
+[27.755s] Installing full_script script to /home/jose/second_cam_calib/install/camera_robot_calibration/lib/camera_robot_calibration
+[27.755s] Installing generate_checkerboard script to /home/jose/second_cam_calib/install/camera_robot_calibration/lib/camera_robot_calibration
+[27.755s] Installing new_calib script to /home/jose/second_cam_calib/install/camera_robot_calibration/lib/camera_robot_calibration
+[27.755s] Installing single_aruco_new_camera_robot_calibration script to /home/jose/second_cam_calib/install/camera_robot_calibration/lib/camera_robot_calibration
+[27.755s] writing list of installed files to '/home/jose/second_cam_calib/build/camera_robot_calibration/install.log'
+[27.772s] Invoked command in '/home/jose/second_cam_calib/src/camera_robot_calibration' returned '0': PYTHONPATH=/home/jose/second_cam_calib/build/camera_robot_calibration/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/jose/second_cam_calib/install/camera_robot_calibration/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/camera_robot_calibration build --build-base /home/jose/second_cam_calib/build/camera_robot_calibration/build install --record /home/jose/second_cam_calib/build/camera_robot_calibration/install.log --single-version-externally-managed install_data

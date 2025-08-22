@@ -1,0 +1,138 @@
+[37.918s] DEBUG:colcon:Command line arguments: ['/usr/bin/colcon', 'build', '--packages-select', 'camera_robot_calibration']
+[37.918s] DEBUG:colcon:Parsed command line arguments: Namespace(log_base=None, log_level=None, verb_name='build', build_base='build', install_base='install', merge_install=False, symlink_install=False, test_result_base=None, continue_on_error=False, executor='parallel', parallel_workers=16, event_handlers=None, ignore_user_meta=False, metas=['./colcon.meta'], base_paths=['.'], packages_ignore=None, packages_ignore_regex=None, paths=None, packages_up_to=None, packages_up_to_regex=None, packages_above=None, packages_above_and_dependencies=None, packages_above_depth=None, packages_select_by_dep=None, packages_skip_by_dep=None, packages_skip_up_to=None, packages_select_build_failed=False, packages_skip_build_finished=False, packages_select_test_failures=False, packages_skip_test_passed=False, packages_select=['camera_robot_calibration'], packages_skip=None, packages_select_regex=None, packages_skip_regex=None, packages_start=None, packages_end=None, allow_overriding=[], cmake_args=None, cmake_target=None, cmake_target_skip_unavailable=False, cmake_clean_cache=False, cmake_clean_first=False, cmake_force_configure=False, ament_cmake_args=None, catkin_cmake_args=None, catkin_skip_building_tests=False, mixin_files=None, mixin=None, verb_parser=<colcon_mixin.mixin.mixin_argument.MixinArgumentDecorator object at 0x7e972dd952a0>, verb_extension=<colcon_core.verb.build.BuildVerb object at 0x7e972dfb24d0>, main=<bound method BuildVerb.main of <colcon_core.verb.build.BuildVerb object at 0x7e972dfb24d0>>, mixin_verb=('build',))
+[79.573s] Level 1:colcon.colcon_core.package_discovery:discover_packages(colcon_meta) check parameters
+[79.573s] Level 1:colcon.colcon_core.package_discovery:discover_packages(recursive) check parameters
+[79.573s] Level 1:colcon.colcon_core.package_discovery:discover_packages(ignore) check parameters
+[79.573s] Level 1:colcon.colcon_core.package_discovery:discover_packages(path) check parameters
+[79.573s] Level 1:colcon.colcon_core.package_discovery:discover_packages(colcon_meta) discover
+[79.573s] Level 1:colcon.colcon_core.package_discovery:discover_packages(recursive) discover
+[79.573s] INFO:colcon.colcon_core.package_discovery:Crawling recursively for packages in '/home/jose/second_cam_calib'
+[79.574s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['ignore', 'ignore_ament_install']
+[79.574s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'ignore'
+[79.574s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'ignore_ament_install'
+[79.574s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['colcon_pkg']
+[79.574s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'colcon_pkg'
+[79.574s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['colcon_meta']
+[79.574s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'colcon_meta'
+[79.574s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['ros']
+[79.574s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'ros'
+[79.585s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['cmake', 'python']
+[79.585s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'cmake'
+[79.585s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'python'
+[79.585s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['python_setup_py']
+[79.585s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'python_setup_py'
+[79.585s] Level 1:colcon.colcon_core.package_identification:_identify(build) by extensions ['ignore', 'ignore_ament_install']
+[79.586s] Level 1:colcon.colcon_core.package_identification:_identify(build) by extension 'ignore'
+[79.586s] Level 1:colcon.colcon_core.package_identification:_identify(build) ignored
+[79.586s] Level 1:colcon.colcon_core.package_identification:_identify(install) by extensions ['ignore', 'ignore_ament_install']
+[79.586s] Level 1:colcon.colcon_core.package_identification:_identify(install) by extension 'ignore'
+[79.586s] Level 1:colcon.colcon_core.package_identification:_identify(install) ignored
+[79.586s] Level 1:colcon.colcon_core.package_identification:_identify(log) by extensions ['ignore', 'ignore_ament_install']
+[79.586s] Level 1:colcon.colcon_core.package_identification:_identify(log) by extension 'ignore'
+[79.586s] Level 1:colcon.colcon_core.package_identification:_identify(log) ignored
+[79.586s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extensions ['ignore', 'ignore_ament_install']
+[79.586s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'ignore'
+[79.586s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'ignore_ament_install'
+[79.586s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extensions ['colcon_pkg']
+[79.586s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'colcon_pkg'
+[79.586s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extensions ['colcon_meta']
+[79.586s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'colcon_meta'
+[79.586s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extensions ['ros']
+[79.586s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'ros'
+[79.586s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extensions ['cmake', 'python']
+[79.586s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'cmake'
+[79.586s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'python'
+[79.587s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extensions ['python_setup_py']
+[79.587s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'python_setup_py'
+[79.587s] Level 1:colcon.colcon_core.package_identification:_identify(src/camera_robot_calibration) by extensions ['ignore', 'ignore_ament_install']
+[79.587s] Level 1:colcon.colcon_core.package_identification:_identify(src/camera_robot_calibration) by extension 'ignore'
+[79.587s] Level 1:colcon.colcon_core.package_identification:_identify(src/camera_robot_calibration) by extension 'ignore_ament_install'
+[79.587s] Level 1:colcon.colcon_core.package_identification:_identify(src/camera_robot_calibration) by extensions ['colcon_pkg']
+[79.587s] Level 1:colcon.colcon_core.package_identification:_identify(src/camera_robot_calibration) by extension 'colcon_pkg'
+[79.587s] Level 1:colcon.colcon_core.package_identification:_identify(src/camera_robot_calibration) by extensions ['colcon_meta']
+[79.587s] Level 1:colcon.colcon_core.package_identification:_identify(src/camera_robot_calibration) by extension 'colcon_meta'
+[79.587s] Level 1:colcon.colcon_core.package_identification:_identify(src/camera_robot_calibration) by extensions ['ros']
+[79.587s] Level 1:colcon.colcon_core.package_identification:_identify(src/camera_robot_calibration) by extension 'ros'
+[79.709s] DEBUG:colcon.colcon_core.package_identification:Package 'src/camera_robot_calibration' with type 'ros.ament_python' and name 'camera_robot_calibration'
+[79.710s] Level 1:colcon.colcon_core.package_identification:_identify(src/multi_camera_aruco) by extensions ['ignore', 'ignore_ament_install']
+[79.710s] Level 1:colcon.colcon_core.package_identification:_identify(src/multi_camera_aruco) by extension 'ignore'
+[79.710s] Level 1:colcon.colcon_core.package_identification:_identify(src/multi_camera_aruco) by extension 'ignore_ament_install'
+[79.710s] Level 1:colcon.colcon_core.package_identification:_identify(src/multi_camera_aruco) by extensions ['colcon_pkg']
+[79.710s] Level 1:colcon.colcon_core.package_identification:_identify(src/multi_camera_aruco) by extension 'colcon_pkg'
+[79.710s] Level 1:colcon.colcon_core.package_identification:_identify(src/multi_camera_aruco) by extensions ['colcon_meta']
+[79.710s] Level 1:colcon.colcon_core.package_identification:_identify(src/multi_camera_aruco) by extension 'colcon_meta'
+[79.710s] Level 1:colcon.colcon_core.package_identification:_identify(src/multi_camera_aruco) by extensions ['ros']
+[79.710s] Level 1:colcon.colcon_core.package_identification:_identify(src/multi_camera_aruco) by extension 'ros'
+[79.718s] DEBUG:colcon.colcon_core.package_identification:Package 'src/multi_camera_aruco' with type 'ros.ament_python' and name 'multi_camera_aruco'
+[79.718s] Level 1:colcon.colcon_core.package_discovery:discover_packages(recursive) using defaults
+[79.719s] Level 1:colcon.colcon_core.package_discovery:discover_packages(ignore) discover
+[79.719s] Level 1:colcon.colcon_core.package_discovery:discover_packages(ignore) using defaults
+[79.719s] Level 1:colcon.colcon_core.package_discovery:discover_packages(path) discover
+[79.719s] Level 1:colcon.colcon_core.package_discovery:discover_packages(path) using defaults
+[79.894s] INFO:colcon.colcon_core.package_selection:Skipping not selected package 'multi_camera_aruco' in 'src/multi_camera_aruco'
+[79.895s] Level 1:colcon.colcon_core.package_discovery:discover_packages(prefix_path) check parameters
+[79.895s] Level 1:colcon.colcon_core.package_discovery:discover_packages(prefix_path) discover
+[79.974s] DEBUG:colcon.colcon_installed_package_information.package_discovery:Found 2 installed packages in /home/jose/second_cam_calib/install
+[79.981s] DEBUG:colcon.colcon_installed_package_information.package_discovery:Found 351 installed packages in /home/jose/ros2_humble/install
+[79.983s] Level 1:colcon.colcon_core.package_discovery:discover_packages(prefix_path) using defaults
+[86.870s] Level 5:colcon.colcon_core.verb:set package 'camera_robot_calibration' build argument 'cmake_args' from command line to 'None'
+[86.870s] Level 5:colcon.colcon_core.verb:set package 'camera_robot_calibration' build argument 'cmake_target' from command line to 'None'
+[86.870s] Level 5:colcon.colcon_core.verb:set package 'camera_robot_calibration' build argument 'cmake_target_skip_unavailable' from command line to 'False'
+[86.870s] Level 5:colcon.colcon_core.verb:set package 'camera_robot_calibration' build argument 'cmake_clean_cache' from command line to 'False'
+[86.870s] Level 5:colcon.colcon_core.verb:set package 'camera_robot_calibration' build argument 'cmake_clean_first' from command line to 'False'
+[86.870s] Level 5:colcon.colcon_core.verb:set package 'camera_robot_calibration' build argument 'cmake_force_configure' from command line to 'False'
+[86.870s] Level 5:colcon.colcon_core.verb:set package 'camera_robot_calibration' build argument 'ament_cmake_args' from command line to 'None'
+[86.870s] Level 5:colcon.colcon_core.verb:set package 'camera_robot_calibration' build argument 'catkin_cmake_args' from command line to 'None'
+[86.870s] Level 5:colcon.colcon_core.verb:set package 'camera_robot_calibration' build argument 'catkin_skip_building_tests' from command line to 'False'
+[86.870s] DEBUG:colcon.colcon_core.verb:Building package 'camera_robot_calibration' with the following arguments: {'ament_cmake_args': None, 'build_base': '/home/jose/second_cam_calib/build/camera_robot_calibration', 'catkin_cmake_args': None, 'catkin_skip_building_tests': False, 'cmake_args': None, 'cmake_clean_cache': False, 'cmake_clean_first': False, 'cmake_force_configure': False, 'cmake_target': None, 'cmake_target_skip_unavailable': False, 'install_base': '/home/jose/second_cam_calib/install/camera_robot_calibration', 'merge_install': False, 'path': '/home/jose/second_cam_calib/src/camera_robot_calibration', 'symlink_install': False, 'test_result_base': None}
+[86.871s] INFO:colcon.colcon_core.executor:Executing jobs using 'parallel' executor
+[86.871s] DEBUG:colcon.colcon_parallel_executor.executor.parallel:run_until_complete
+[86.872s] INFO:colcon.colcon_ros.task.ament_python.build:Building ROS package in '/home/jose/second_cam_calib/src/camera_robot_calibration' with build type 'ament_python'
+[86.872s] Level 1:colcon.colcon_core.shell:create_environment_hook('camera_robot_calibration', 'ament_prefix_path')
+[86.974s] INFO:colcon.colcon_core.plugin_system:Skipping extension 'colcon_core.shell.bat': Not used on non-Windows systems
+[86.975s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/jose/second_cam_calib/install/camera_robot_calibration/share/camera_robot_calibration/hook/ament_prefix_path.ps1'
+[86.977s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/jose/second_cam_calib/install/camera_robot_calibration/share/camera_robot_calibration/hook/ament_prefix_path.dsv'
+[86.983s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/jose/second_cam_calib/install/camera_robot_calibration/share/camera_robot_calibration/hook/ament_prefix_path.sh'
+[86.986s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[86.987s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[87.580s] INFO:colcon.colcon_core.task.python.build:Building Python package in '/home/jose/second_cam_calib/src/camera_robot_calibration'
+[87.580s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[87.580s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[88.594s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/jose/second_cam_calib/src/camera_robot_calibration': PYTHONPATH=/home/jose/second_cam_calib/build/camera_robot_calibration/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/jose/second_cam_calib/install/camera_robot_calibration/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/camera_robot_calibration build --build-base /home/jose/second_cam_calib/build/camera_robot_calibration/build install --record /home/jose/second_cam_calib/build/camera_robot_calibration/install.log --single-version-externally-managed install_data
+[89.203s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/jose/second_cam_calib/src/camera_robot_calibration' returned '0': PYTHONPATH=/home/jose/second_cam_calib/build/camera_robot_calibration/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/jose/second_cam_calib/install/camera_robot_calibration/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/camera_robot_calibration build --build-base /home/jose/second_cam_calib/build/camera_robot_calibration/build install --record /home/jose/second_cam_calib/build/camera_robot_calibration/install.log --single-version-externally-managed install_data
+[89.229s] Level 1:colcon.colcon_core.environment:checking '/home/jose/second_cam_calib/install/camera_robot_calibration' for CMake module files
+[89.230s] Level 1:colcon.colcon_core.environment:checking '/home/jose/second_cam_calib/install/camera_robot_calibration' for CMake config files
+[89.230s] Level 1:colcon.colcon_core.environment:checking '/home/jose/second_cam_calib/install/camera_robot_calibration/lib'
+[89.230s] Level 1:colcon.colcon_core.environment:checking '/home/jose/second_cam_calib/install/camera_robot_calibration/bin'
+[89.230s] Level 1:colcon.colcon_core.environment:checking '/home/jose/second_cam_calib/install/camera_robot_calibration/lib/pkgconfig/camera_robot_calibration.pc'
+[89.231s] Level 1:colcon.colcon_core.environment:checking '/home/jose/second_cam_calib/install/camera_robot_calibration/lib/python3.10/site-packages'
+[89.231s] Level 1:colcon.colcon_core.shell:create_environment_hook('camera_robot_calibration', 'pythonpath')
+[89.231s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/jose/second_cam_calib/install/camera_robot_calibration/share/camera_robot_calibration/hook/pythonpath.ps1'
+[89.231s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/jose/second_cam_calib/install/camera_robot_calibration/share/camera_robot_calibration/hook/pythonpath.dsv'
+[89.244s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/jose/second_cam_calib/install/camera_robot_calibration/share/camera_robot_calibration/hook/pythonpath.sh'
+[89.256s] Level 1:colcon.colcon_core.environment:checking '/home/jose/second_cam_calib/install/camera_robot_calibration/bin'
+[89.256s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(camera_robot_calibration)
+[89.256s] INFO:colcon.colcon_core.shell:Creating package script '/home/jose/second_cam_calib/install/camera_robot_calibration/share/camera_robot_calibration/package.ps1'
+[89.270s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/jose/second_cam_calib/install/camera_robot_calibration/share/camera_robot_calibration/package.dsv'
+[89.285s] INFO:colcon.colcon_core.shell:Creating package script '/home/jose/second_cam_calib/install/camera_robot_calibration/share/camera_robot_calibration/package.sh'
+[89.299s] INFO:colcon.colcon_core.shell:Creating package script '/home/jose/second_cam_calib/install/camera_robot_calibration/share/camera_robot_calibration/package.bash'
+[89.314s] INFO:colcon.colcon_core.shell:Creating package script '/home/jose/second_cam_calib/install/camera_robot_calibration/share/camera_robot_calibration/package.zsh'
+[89.328s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/jose/second_cam_calib/install/camera_robot_calibration/share/colcon-core/packages/camera_robot_calibration)
+[89.329s] DEBUG:colcon.colcon_parallel_executor.executor.parallel:closing loop
+[89.329s] DEBUG:colcon.colcon_parallel_executor.executor.parallel:loop closed
+[89.329s] DEBUG:colcon.colcon_parallel_executor.executor.parallel:run_until_complete finished with '0'
+[89.329s] DEBUG:colcon.colcon_core.event_reactor:joining thread
+[89.367s] INFO:colcon.colcon_core.plugin_system:Skipping extension 'colcon_notification.desktop_notification.terminal_notifier': Not used on non-Darwin systems
+[89.368s] INFO:colcon.colcon_core.plugin_system:Skipping extension 'colcon_notification.desktop_notification.win32': Not used on non-Windows systems
+[89.368s] INFO:colcon.colcon_notification.desktop_notification:Sending desktop notification using 'notify2'
+[89.378s] DEBUG:colcon.colcon_core.event_reactor:joined thread
+[89.378s] INFO:colcon.colcon_core.shell:Creating prefix script '/home/jose/second_cam_calib/install/local_setup.ps1'
+[89.384s] INFO:colcon.colcon_core.shell:Creating prefix util module '/home/jose/second_cam_calib/install/_local_setup_util_ps1.py'
+[89.398s] INFO:colcon.colcon_core.shell:Creating prefix chain script '/home/jose/second_cam_calib/install/setup.ps1'
+[89.414s] INFO:colcon.colcon_core.shell:Creating prefix script '/home/jose/second_cam_calib/install/local_setup.sh'
+[89.428s] INFO:colcon.colcon_core.shell:Creating prefix util module '/home/jose/second_cam_calib/install/_local_setup_util_sh.py'
+[89.440s] INFO:colcon.colcon_core.shell:Creating prefix chain script '/home/jose/second_cam_calib/install/setup.sh'
+[89.455s] INFO:colcon.colcon_core.shell:Creating prefix script '/home/jose/second_cam_calib/install/local_setup.bash'
+[89.468s] INFO:colcon.colcon_core.shell:Creating prefix chain script '/home/jose/second_cam_calib/install/setup.bash'
+[89.482s] INFO:colcon.colcon_core.shell:Creating prefix script '/home/jose/second_cam_calib/install/local_setup.zsh'
+[89.496s] INFO:colcon.colcon_core.shell:Creating prefix chain script '/home/jose/second_cam_calib/install/setup.zsh'

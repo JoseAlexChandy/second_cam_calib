@@ -1,0 +1,24 @@
+[1.401s] Invoking command in '/home/jose/second_cam_calib/build/camera_robot_calibration': PYTHONPATH=/home/jose/second_cam_calib/build/camera_robot_calibration/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/jose/second_cam_calib/install/camera_robot_calibration/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py develop --editable --build-directory /home/jose/second_cam_calib/build/camera_robot_calibration/build --no-deps symlink_data
+[1.823s] running develop
+[2.037s] running egg_info
+[2.037s] creating camera_robot_calibration.egg-info
+[2.037s] writing camera_robot_calibration.egg-info/PKG-INFO
+[2.037s] writing dependency_links to camera_robot_calibration.egg-info/dependency_links.txt
+[2.037s] writing entry points to camera_robot_calibration.egg-info/entry_points.txt
+[2.037s] writing requirements to camera_robot_calibration.egg-info/requires.txt
+[2.037s] writing top-level names to camera_robot_calibration.egg-info/top_level.txt
+[2.041s] writing manifest file 'camera_robot_calibration.egg-info/SOURCES.txt'
+[2.042s] reading manifest file 'camera_robot_calibration.egg-info/SOURCES.txt'
+[2.043s] writing manifest file 'camera_robot_calibration.egg-info/SOURCES.txt'
+[2.046s] running build_ext
+[2.047s] Creating /home/jose/second_cam_calib/install/camera_robot_calibration/lib/python3.10/site-packages/camera-robot-calibration.egg-link (link to .)
+[2.047s] Installing camera_robot_calibration script to /home/jose/second_cam_calib/install/camera_robot_calibration/lib/camera_robot_calibration
+[2.047s] 
+[2.047s] Installed /home/jose/second_cam_calib/build/camera_robot_calibration
+[2.047s] running symlink_data
+[2.047s] symbolically linking /home/jose/second_cam_calib/build/camera_robot_calibration/package.xml -> /home/jose/second_cam_calib/install/camera_robot_calibration/share/camera_robot_calibration
+[2.048s] creating /home/jose/second_cam_calib/install/camera_robot_calibration/share/ament_index
+[2.048s] creating /home/jose/second_cam_calib/install/camera_robot_calibration/share/ament_index/resource_index
+[2.048s] creating /home/jose/second_cam_calib/install/camera_robot_calibration/share/ament_index/resource_index/packages
+[2.048s] symbolically linking /home/jose/second_cam_calib/build/camera_robot_calibration/resource/camera_robot_calibration -> /home/jose/second_cam_calib/install/camera_robot_calibration/share/ament_index/resource_index/packages
+[2.070s] Invoked command in '/home/jose/second_cam_calib/build/camera_robot_calibration' returned '0': PYTHONPATH=/home/jose/second_cam_calib/build/camera_robot_calibration/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/jose/second_cam_calib/install/camera_robot_calibration/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py develop --editable --build-directory /home/jose/second_cam_calib/build/camera_robot_calibration/build --no-deps symlink_data

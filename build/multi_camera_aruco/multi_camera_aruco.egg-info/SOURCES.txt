@@ -1,0 +1,13 @@
+package.xml
+setup.cfg
+setup.py
+config/camera_configs.yaml
+launch/multi_camera_aruco_launch.py
+multi_camera_aruco/__init__.py
+multi_camera_aruco.egg-info/PKG-INFO
+multi_camera_aruco.egg-info/SOURCES.txt
+multi_camera_aruco.egg-info/dependency_links.txt
+multi_camera_aruco.egg-info/entry_points.txt
+multi_camera_aruco.egg-info/requires.txt
+multi_camera_aruco.egg-info/top_level.txt
+multi_camera_aruco.egg-info/zip-safe

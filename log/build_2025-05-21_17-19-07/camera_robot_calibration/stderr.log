@@ -1,0 +1,5 @@
+  File "/home/jose/second_cam_calib/install/camera_robot_calibration/lib/python3.10/site-packages/camera_robot_calibration/new_calib.py", line 18
+    global pause_viewer = False  # Flag to control camera access in the viewer
+                        ^
+SyntaxError: invalid syntax
+

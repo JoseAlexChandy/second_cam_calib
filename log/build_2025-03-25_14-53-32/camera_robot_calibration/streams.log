@@ -1,0 +1,18 @@
+[2.263s] Invoking command in '/home/jose/second_cam_calib/build/camera_robot_calibration': PYTHONPATH=/home/jose/second_cam_calib/build/camera_robot_calibration/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/jose/second_cam_calib/install/camera_robot_calibration/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py develop --editable --build-directory /home/jose/second_cam_calib/build/camera_robot_calibration/build --no-deps symlink_data
+[2.713s] running develop
+[3.034s] running egg_info
+[3.034s] writing camera_robot_calibration.egg-info/PKG-INFO
+[3.043s] writing dependency_links to camera_robot_calibration.egg-info/dependency_links.txt
+[3.043s] writing entry points to camera_robot_calibration.egg-info/entry_points.txt
+[3.043s] writing requirements to camera_robot_calibration.egg-info/requires.txt
+[3.043s] writing top-level names to camera_robot_calibration.egg-info/top_level.txt
+[3.055s] reading manifest file 'camera_robot_calibration.egg-info/SOURCES.txt'
+[3.057s] writing manifest file 'camera_robot_calibration.egg-info/SOURCES.txt'
+[3.065s] running build_ext
+[3.065s] Creating /home/jose/second_cam_calib/install/camera_robot_calibration/lib/python3.10/site-packages/camera-robot-calibration.egg-link (link to .)
+[3.066s] Installing camera_robot_calibration script to /home/jose/second_cam_calib/install/camera_robot_calibration/lib/camera_robot_calibration
+[3.066s] Installing camera_robot_calibration_tf script to /home/jose/second_cam_calib/install/camera_robot_calibration/lib/camera_robot_calibration
+[3.066s] 
+[3.066s] Installed /home/jose/second_cam_calib/build/camera_robot_calibration
+[3.067s] running symlink_data
+[3.179s] Invoked command in '/home/jose/second_cam_calib/build/camera_robot_calibration' returned '0': PYTHONPATH=/home/jose/second_cam_calib/build/camera_robot_calibration/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/jose/second_cam_calib/install/camera_robot_calibration/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py develop --editable --build-directory /home/jose/second_cam_calib/build/camera_robot_calibration/build --no-deps symlink_data

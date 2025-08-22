@@ -1,0 +1,25 @@
+running develop
+running egg_info
+writing camera_robot_calibration.egg-info/PKG-INFO
+writing dependency_links to camera_robot_calibration.egg-info/dependency_links.txt
+writing entry points to camera_robot_calibration.egg-info/entry_points.txt
+writing requirements to camera_robot_calibration.egg-info/requires.txt
+writing top-level names to camera_robot_calibration.egg-info/top_level.txt
+reading manifest file 'camera_robot_calibration.egg-info/SOURCES.txt'
+writing manifest file 'camera_robot_calibration.egg-info/SOURCES.txt'
+running build_ext
+Creating /home/jose/second_cam_calib/install/camera_robot_calibration/lib/python3.10/site-packages/camera-robot-calibration.egg-link (link to .)
+Installing camera_robot_calibration script to /home/jose/second_cam_calib/install/camera_robot_calibration/lib/camera_robot_calibration
+Installing camera_robot_calibration_tf script to /home/jose/second_cam_calib/install/camera_robot_calibration/lib/camera_robot_calibration
+Installing check_aruco_board_generate script to /home/jose/second_cam_calib/install/camera_robot_calibration/lib/camera_robot_calibration
+Installing checkerboard_aruco_new_camera_robot_calibration script to /home/jose/second_cam_calib/install/camera_robot_calibration/lib/camera_robot_calibration
+Installing franka_robot_control script to /home/jose/second_cam_calib/install/camera_robot_calibration/lib/camera_robot_calibration
+Installing full_script script to /home/jose/second_cam_calib/install/camera_robot_calibration/lib/camera_robot_calibration
+Installing generate_checkerboard script to /home/jose/second_cam_calib/install/camera_robot_calibration/lib/camera_robot_calibration
+Installing new_calib script to /home/jose/second_cam_calib/install/camera_robot_calibration/lib/camera_robot_calibration
+Installing single_aruco_new_camera_robot_calibration script to /home/jose/second_cam_calib/install/camera_robot_calibration/lib/camera_robot_calibration
+
+Installed /home/jose/second_cam_calib/build/camera_robot_calibration
+running symlink_data
+symbolically linking /home/jose/second_cam_calib/build/camera_robot_calibration/package.xml -> /home/jose/second_cam_calib/install/camera_robot_calibration/share/camera_robot_calibration
+symbolically linking /home/jose/second_cam_calib/build/camera_robot_calibration/resource/camera_robot_calibration -> /home/jose/second_cam_calib/install/camera_robot_calibration/share/ament_index/resource_index/packages

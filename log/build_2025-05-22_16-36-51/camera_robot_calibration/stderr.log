@@ -1,0 +1,5 @@
+  File "/home/jose/second_cam_calib/install/camera_robot_calibration/lib/python3.10/site-packages/camera_robot_calibration/new_calib.py", line 943
+    global charuco_board, aruco_dict
+    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+SyntaxError: name 'charuco_board' is used prior to global declaration
+

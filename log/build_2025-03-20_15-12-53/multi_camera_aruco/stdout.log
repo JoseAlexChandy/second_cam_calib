@@ -1,0 +1,22 @@
+running develop
+running egg_info
+creating multi_camera_aruco.egg-info
+writing multi_camera_aruco.egg-info/PKG-INFO
+writing dependency_links to multi_camera_aruco.egg-info/dependency_links.txt
+writing entry points to multi_camera_aruco.egg-info/entry_points.txt
+writing requirements to multi_camera_aruco.egg-info/requires.txt
+writing top-level names to multi_camera_aruco.egg-info/top_level.txt
+writing manifest file 'multi_camera_aruco.egg-info/SOURCES.txt'
+reading manifest file 'multi_camera_aruco.egg-info/SOURCES.txt'
+writing manifest file 'multi_camera_aruco.egg-info/SOURCES.txt'
+running build_ext
+Creating /home/jose/second_cam_calib/install/multi_camera_aruco/lib/python3.10/site-packages/multi-camera-aruco.egg-link (link to .)
+Installing multi_camera_aruco_node script to /home/jose/second_cam_calib/install/multi_camera_aruco/lib/multi_camera_aruco
+
+Installed /home/jose/second_cam_calib/build/multi_camera_aruco
+running symlink_data
+creating /home/jose/second_cam_calib/install/multi_camera_aruco/share/multi_camera_aruco/launch
+symbolically linking /home/jose/second_cam_calib/build/multi_camera_aruco/launch/multi_camera_aruco_launch.py -> /home/jose/second_cam_calib/install/multi_camera_aruco/share/multi_camera_aruco/launch
+creating /home/jose/second_cam_calib/install/multi_camera_aruco/share/multi_camera_aruco/config
+symbolically linking /home/jose/second_cam_calib/build/multi_camera_aruco/config/camera_configs.yaml -> /home/jose/second_cam_calib/install/multi_camera_aruco/share/multi_camera_aruco/config
+symbolically linking /home/jose/second_cam_calib/build/multi_camera_aruco/package.xml -> /home/jose/second_cam_calib/install/multi_camera_aruco/share/multi_camera_aruco
